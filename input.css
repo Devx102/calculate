@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+.calculator .container {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 84px);
+  grid-template-rows: 180px 90px 90px 90px 90px 90px 90px 90px;
+  gap: 4px;
+  justify-content: center;
+  align-content: end;
+}
+.calculator button {
+  box-shadow:
+    inset 1px 1px 3px rgba(255, 255, 255, 0.05),
+    inset -3px -3px 6px rgba(0, 0, 0, 0.8),
+    3px 3px 8px rgba(0, 0, 0, 0.5);
+  font-size: 24px;
+  border-color: gray;
+  border-width: 1px;
+
+  border-radius: 20px;
+  color: white;
+  background-color: black;
+  border-radius: 5px;
+}
+.calculator #box1 {
+  grid-column-start: 1;
+  grid-column-end: 5;
+  grid-column-start: 1;
+}
+
+.calculator #equalTo {
+  grid-column: 1 / 5;
+}
+
+.Box {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 84px);
+  grid-template-rows: 90px 90px 90px 90px 90px 90px 90px;
+  gap: 4px;
+  justify-content: center;
+  align-content: center;
+}
+ button {
+  box-shadow:
+    inset 1px 1px 3px rgba(255, 255, 255, 0.05),
+    inset -3px -3px 6px rgba(0, 0, 0, 0.8),
+    3px 3px 8px rgba(0, 0, 0, 0.5);
+  font-size: 24px;
+  border-color: gray;
+  border-width: 1px;
+
+  border-radius: 20px;
+  color: white;
+  background-color: black;
+  border-radius: 5px;
+}
+
+#input1{
+
+  grid-column-start: 1;
+  grid-column-end: 5;
+  background: #000;
+}
+#input2 {
+
+  grid-column-start: 1;
+  grid-column-end: 5;
+  background: #000;
+}
+.bmi .equalTo{
+   grid-column: 1 /5;
+}
+
+#input3 {
+
+  grid-column-start: 1;
+  grid-column-end: 5;
+  background: #000;
+}

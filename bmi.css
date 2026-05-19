@@ -1,0 +1,5 @@
+@import "tailwindcss";
+.Box{
+    grid-template-columns: repeat(4,84px);
+     grid-template-rows:180px 90px 90px 90px 90px 90px;
+}
